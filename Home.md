@@ -19,6 +19,7 @@ _Data sheet:_
 From DP, reports -> Cougar Mountain - All Donors Setup report. Use the "Donor Perfect Gift Filter", editing the dates within to the ones relevant.
 
 To prepare the data for import, delete row 1. Rename tab as "Import Data". Create a column between C and D. Label it "Full name". Fill the boxes using this formula: =TRIM(CONCATENATE(B2," ",C2))
+
 Move this page behind Sheet 1 on the import. Use the fill tool to restore color on line 1.
 
 Go to Sheet1. You will need to fill in each item in yellow.
@@ -48,12 +49,12 @@ Create a copy of Sheet1 using CTRL+Mouse Drag and rename the copy as "CM Import.
 On page "CM Import", Select All by clicking the top corner box, copy, past Special, Values.
 
 The result will be will be exported to 
--- C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Final Imports\DPO AR Customer imports\AR Customer List Apr30.xlsx
+-- C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Final Imports\DPO AR Customer imports\AR Customer List 2019-0430.xlsx
 -- Note: The date is different every time.
 
-The actual import will be created as 
--- C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Final Imports\DPO AR Customer imports\AR Customer List Apr30.xlsx
--- Note: The date is different every time.
+Go to the tab CM Import. Save the one page as 
+-- C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Final Imports\DPO AR Customer imports\AR Customer List 2019-0430.txt
+-- Notes: You will get a warning that it is saving one tab. This is fine. After saving, close the file without saving again. 
 
 Open
 -- C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Import Templates\SA Transactions.xlsx
