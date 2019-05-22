@@ -12,10 +12,10 @@ Cougar Mountain Transaction Export from Donor Perfect Online(DPO)
 The Import into CM has three parts. One is a Customer list, the second will be transactions, the third will be Administrative Assessments.
 
 **Customer List**
-Template: Open
-Open C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Import Templates\AR Customer List.xlsx
+Starting Template: Using File Explorer, Open
+     C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Import Templates\AR Customer List.xlsx
 
-_Data sheet:_
+(All) Report from Donor Perfect: _Data sheet:_
 From DP, reports -> Cougar Mountain - All Donors Setup report. Use the "Donor Perfect Gift Filter", editing the dates within to the ones relevant.
 
 To prepare the data for import, delete row 1. Rename tab as "Import Data". Create a column between C and D. Label it "Full name". Fill the boxes using this formula: =TRIM(CONCATENATE(B2," ",C2))
