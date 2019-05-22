@@ -1,6 +1,6 @@
 Welcome to the DataConversion wiki!
 
-Sales(SA)
+Sales module(SA)
 Donor Perfect Online (DPO)
 Cougar Mountain (CM)
 
@@ -11,12 +11,54 @@ Cougar Mountain Transaction Export from Donor Perfect Online(DPO)
 
 The Import into CM has three parts. One is a Customer list, the second will be transactions, the third will be Administrative Assessments.
 
-From DP, reports -> Cougar Mountain - All Donors Setup will be exported to 
--- C:\Users\DELL\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Final Imports\AR Customer List Apr30.xlsx
+**Customer List**
+Template: Open
+Open C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Import Templates\AR Customer List.xlsx
+
+_Data sheet:_
+From DP, reports -> Cougar Mountain - All Donors Setup report. Use the "Donor Perfect Gift Filter", editing the dates within to the ones relevant.
+
+To prepare the data for import, delete row 1. Rename tab as "Import Data". Create a column between C and D. Label it "Full name". Fill the boxes using this formula: =TRIM(CONCATENATE(B2," ",C2))
+Move this page behind Sheet 1 on the import. Use the fill tool to restore color on line 1.
+
+Go to Sheet1. You will need to fill in each item in yellow.
+For each column, use these formulas:
+A   Customer Number: ='Import Data'!A2
+B   AR Code="AR"
+C   Customer Type = leave blank
+D  Customer Name = ='Import Data'!D2
+E   Billing contact Name = =IF('Import Data'!E2<>"",'Import Data'!E2,"")
+F   Billing Address Line 1 ='Import Data'!F2
+G   Billing Address Line 2 =IF('Import Data'!G2<>"",'Import Data'!G2,"")
+H   Billing City = ='Import Data'!H2
+I   Billing State / Province = ='Import Data'!I2
+J   Billing Postal Code = ='Import Data'!J2
+K   Billing Country = United States
+...
+AI  Date Created = ='Import Data'!L2
+AL  EFT Cusomer Flag = 0
+AV-BE User Defined Fields = 0
+...
+BQ   Additional Date  = 'Import Data'!L2
+
+Note the last line of the entries, and then use drag handles to replicate the entries to that line plus 1 on Sheet1.
+
+Create a copy of Sheet1 using CTRL+Mouse Drag and rename the copy as "CM Import."
+
+On page "CM Import", Select All by clicking the top corner box, copy, past Special, Values.
+
+The result will be will be exported to 
+-- C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Final Imports\DPO AR Customer imports\AR Customer List Apr30.xlsx
 -- Note: The date is different every time.
 
-Resulting data populates empty template obtained from 
--- C:\Users\DELL\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Import Templates\SA Transactions.xlsx
+The actual import will be created as 
+-- C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Final Imports\DPO AR Customer imports\AR Customer List Apr30.xlsx
+-- Note: The date is different every time.
+
+Open
+-- C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Import Templates\SA Transactions.xlsx
+
+Use the copy feature of Excel to put the 
 
 From DP, reports -> DPO Transactions
 
