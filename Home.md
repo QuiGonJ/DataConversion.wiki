@@ -82,9 +82,7 @@ Copy page, rename the tabs as Checks and DPO.
 On the Checks tab, delete all transactions that do not read "CK"
 On the DPO tab, delete all transactions that read "CK"
 
-Use the copy feature of Excel to put the 
-
-From DP, reports -> DPO Transactions
+Insert 
 
 
 
