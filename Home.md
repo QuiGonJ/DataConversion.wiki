@@ -43,7 +43,7 @@ AV-BE User Defined Fields = 0
 ...
 BQ   Additional Date  = 'Import Data'!L2
 
-Note the last line of the entries, and then use drag handles to replicate the entries to that line on sheet 1. Starting with column 2, double click the drag handle on the box, and it will fill in all the entries for you.
+Note the last line of the entries, and then use drag handles to replicate the entries to that line on sheet 1. Starting with column 2 on sheet 1, double click the drag handle on the box, and it will fill in all the entries for you.
 
 Create a copy of Sheet1 using CTRL+Mouse Drag and rename the copy as "CM Import."
 
