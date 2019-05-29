@@ -22,8 +22,9 @@ To prepare the data for import, delete row 1. Rename tab as "Import Data". Creat
 
 Move this page behind Sheet 1 on the import template. Use the fill tool to restore color on line 1.
 
-Go to Sheet1. You will need to fill in each item in yellow.
+
 For each column, use these formulas:
+Was: (Go to Sheet1. You will need to fill in each item in yellow.)
 A   Customer Number: ='Import Data'!A2
 B   AR Code="AR"
 C   Customer Type = leave blank
