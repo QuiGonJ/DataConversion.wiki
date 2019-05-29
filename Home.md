@@ -20,7 +20,7 @@ From DP, reports -> Cougar Mountain - All Donors Setup report. Use the "Donor Pe
 
 To prepare the data for import, delete row 1. Rename tab as "Import Data". Create a column between C and D. Label it "Full name". Fill the boxes using this formula: =TRIM(CONCATENATE(B2," ",C2))
 
-Move this page behind Sheet 1 on the import. Use the fill tool to restore color on line 1.
+Move this page behind Sheet 1 on the import template. Use the fill tool to restore color on line 1.
 
 Go to Sheet1. You will need to fill in each item in yellow.
 For each column, use these formulas:
