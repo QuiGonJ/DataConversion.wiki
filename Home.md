@@ -16,7 +16,7 @@ Starting Template: Using File Explorer, Open
      C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Import Templates\AR Customer List.xlsx
 
 (All) Report from Donor Perfect: _Data sheet:_
-From DP, reports -> Cougar Mountain - All Donors Setup report. Use the "Donor Perfect Gift Filter", editing the dates within to the ones relevant.
+From DP, reports -> Cougar Mountain - All Donors Setup report. Use the "Donor Perfect Gift Filter", editing the dates within to the ones relevant. Edit so the dates line up from Tuesday to Tuesday.
 
 To prepare the data for import, delete row 1. Rename tab as "Import Data". Create a column between C and D. Label it "Full name". Fill the boxes using this formula: =TRIM(CONCATENATE(B2," ",C2))
 
@@ -56,24 +56,41 @@ Go to the tab CM Import. Save the one page as
 -- C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Final Imports\DPO AR Customer imports\AR Customer List 2019-0430.txt
 -- Notes: You will get a warning that it is saving one tab. This is fine. After saving, close the file without saving again. 
 
-Open
+**SA Transactions from DPO to Denali **
+
+Starting Template: Open
 -- C:\Users\[username]\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Import Templates\SA Transactions.xlsx
+
+In DPO, open (All) Report from Donor Perfect: _Data sheet:_
+From DP, reports -> Cougar Mountain - Transaction Report. Use the "Donor Perfect Gift Filter", editing the dates within to the ones relevant. Edit so the dates line up from Tuesday to Tuesday.
+
+To prepare the data for import, delete row 1. Rename tab as "Import Data". Create a column between C and D. Label it "Full name". Fill the boxes using this formula: =TRIM(CONCATENATE(B2," ",C2))
+
+Convert Column G to numbers, then as change cell format from Currency to Number. We can't have commas in the import. It will break it.
+
+Create a column between H&I. Rename the new column I as "CM Code". 
+For items starting xxxx, use  
+4010: use =RIGHT(H2,5)
+4020: use =RIGHT(H2,5)+2
+4030: use =RIGHT(H2,5)+3
+4040: use =RIGHT(52,5)+4
+5010: use PSFEES
+
+Make sure something exists on each line in column M, pulling from L or N as needed.
+
+Copy page, rename the tabs as Checks and DPO. 
+On the Checks tab, delete all transactions that do not read "CK"
+On the DPO tab, delete all transactions that read "CK"
 
 Use the copy feature of Excel to put the 
 
 From DP, reports -> DPO Transactions
 
+
+
 From DP, reports -> Cougar Mountain - Transaction List will be exported to 
 -- C:\Users\DELL\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Final Imports\SA Transactions Apr30.xlsx
 -- Note: The date is different every time.
 
-Resulting data populates empty template obtained from 
--- C:\Users\DELL\Dropbox (Bridges)\NCE Moving to Denali Cougar Mountain\Import Templates\SA Transactions.xlsx
-
-Conversion from Bill.com
-===========================
-In Bill.com, go to Reports, Cash Detail Report 
--- Select dates, "Show Bill Description
--- Save to 
 
 
